@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+body { width: 320px; padding: 12px; font-family: sans-serif; }
+textarea { width: 100%; height: 120px; box-sizing: border-box; }
+input, select { width: 100%; box-sizing: border-box; margin: 4px 0 8px; }
+button { width: 100%; padding: 8px; background: #00a6a7; color: #fff; border: none; border-radius: 6px; cursor: pointer; }
+</style>
+</head>
+<body>
+  <label>模型提供商</label>
+  <select id="provider">
+    <option value="deepseek">DeepSeek</option>
+    <option value="glm">智谱 GLM</option>
+  </select>
+  <label>API Key</label>
+  <input id="apiKey" type="password" placeholder="sk-...">
+  <label>个人背景（简历/项目经历）</label>
+  <textarea id="backgroundInfo" placeholder="粘贴你的简历、项目经历、技能、求职意向..."></textarea>
+  <button id="save">保存</button>
+  <p id="status"></p >
+  <script src="popup.js"></script>
+</body>
+</html>

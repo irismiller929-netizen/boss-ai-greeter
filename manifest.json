@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Boss AI 打招呼",
+  "version": "1.0.0",
+  "description": "读取 Boss 职位 JD，结合个人背景生成打招呼话术",
+  "permissions": ["storage", "activeTab"],
+  "host_permissions": [
+    "https://api.deepseek.com/*",
+    "https://open.bigmodel.cn/*"
+  ],
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [
+    {
+      "matches": ["https://www.zhipin.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": { "default_popup": "popup.html" }
+}
